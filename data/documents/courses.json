@@ -1,0 +1,16 @@
+[
+  {
+    "course_id": "BIO101",
+    "course_name": "Introduction to Biology",
+    "topics": ["Cell Biology", "Genetics", "Evolution"],
+    "credits": 3,
+    "prerequisites": []
+  },
+  {
+    "course_id": "CHEM201",
+    "course_name": "Organic Chemistry",
+    "topics": ["Molecular Structure", "Reaction Mechanisms", "Synthesis"],
+    "credits": 4,
+    "prerequisites": ["CHEM101"]
+  }
+]
